@@ -5,6 +5,6 @@ Cloudinary is a *C*ontent *D*elivery *N*etwork service, or `CDN` for short. Powe
 
 Think of it like this: With images bundled in with the code, the server has to do extra work fetching those images from the images directory. Delegating this task of fetching images to a CDN, as described above, will not only reduce load on the server, but also speed up requests.
 
-HOW? Any decent CDN service has it's nodes scattered across the globe, about few tens in every continent. Thereby, there is a local server belonging to this CDN service provider, which in all likelihood is physically closer than the application server to most of the users. 
+HOW? Any decent CDN service has it's nodes scattered across the globe, about a few tens on every continent. Thereby, there is a local server belonging to this CDN service provider, which in all likelihood is physically closer than the application server to most of the users. 
 
 In short, the packets of data containing image information have to be transmitted a shorter distance, thereby reducing latency, speeding up response times, keeping your server less busy. 
