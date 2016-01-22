@@ -1,0 +1,1 @@
+GPL *aka* graVITas Premier League is a work of [IEEE Computer Society, VIT Student chapter](htp://www.ieeecsvit.com). Follow us on [Twitter](https://twitter.com/gravitasgpl) and [Facebook](https://www.facebook.com/gravitaspremierleague).
