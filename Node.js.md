@@ -1,5 +1,3 @@
-# Node.js
-
 1. If the `js` at the end of the title attracts comparisons to JavaScript, then you are absolutely correct. Node.js is an I/O event driven JavaScript environment, based on Google Chrome's V8 engine. 
 
 2. While HTML, CSS and JavaScript handle the front-end aspect of the application, Node.js (more specifically, a framework), handles the back-end. This includes tasks like request handling, database queries, user authentication, application security, error handling, and so on.
