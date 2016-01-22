@@ -10,7 +10,6 @@
   * [[JavaScript]]
   * [[Git]]
   * [[Node.Js]]
-  * [[Heroku]]
 
 **Setup instructions**
   * [[Mac OSX]] 
@@ -22,7 +21,9 @@
   * [[Overview]]
   * [[Module reference]]
   * [[Points of interest]]
-  
+  * [[Heroku]]
+  * [[Cloudinary]] 
+ 
 **Developer guidelines**
   * [[Best practices]]
   * [[Dev Ops]]
