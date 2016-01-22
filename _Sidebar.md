@@ -27,6 +27,3 @@
 **Developer guidelines**
   * [[Best practices]]
   * [[Dev Ops]]
-
-**Timeline**
-  * [[Change log]]
