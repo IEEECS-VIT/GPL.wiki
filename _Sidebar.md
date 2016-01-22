@@ -4,11 +4,12 @@
   * [[Home]]
 
 **First steps**
-  * [[JavaScript]]
-  * [[CSS]]
+  * [[Programming 101]]
   * [[HTML]]
-  * [[Node.Js]]
+  * [[CSS]]
+  * [[JavaScript]]
   * [[Git]]
+  * [[Node.Js]]
   * [[Heroku]]
 
 **Setup instructions**
@@ -22,9 +23,9 @@
   * [[Module reference]]
   * [[Points of interest]]
   
-
 **Developer guidelines**
   * [[Best practices]]
+  * [[Dev Ops]]
 
 **Timeline**
   * [[Change log]]
