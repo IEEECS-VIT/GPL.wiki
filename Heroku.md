@@ -4,4 +4,4 @@
 
 3. If the results are satisfactory, then the changes can be promoted to production.
 
-4. Heroku integrates seamlessly with GitHub an a wide range of team coordination tools, making your life as a developer a little easier.
+4. Heroku integrates seamlessly with GitHub and a wide range of team coordination tools, making your life as a developer a little easier.
