@@ -8,6 +8,8 @@
 
 4. Always question provided approaches, fixating your attention on how to continually better the existing process and way of work. Take **nothing** for granted.
 
-5. Lastly, enjoy yourself! There is nothing wrong with having some fun along the learning curve.
+5. In extension to point 3, never be afraid to ask! Remember, there are no stupid questions, and that asking for help when you have parked yourself up a tree will save you potentially several hours of searching time.
+
+6. Lastly, enjoy yourself! There is nothing wrong with having some fun along the learning curve.
 
 *Note*: The instructions provided above apply to just about any technical project work, as you might have already guessed.
