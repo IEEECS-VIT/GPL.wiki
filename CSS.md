@@ -1,6 +1,6 @@
 # Cascading Style Sheets
 
-Quite simply put, they help developers make their web-pages beautiful. Think back to some of your favourite websites, and it's a safe bet that quite a few of them have that jaw dropping fancy designs. Or, the more subtle classy kind.
+Quite simply put, they help developers make their web-pages beautiful. Think back to some of your favourite websites, and it's a safe bet that quite a few of them have that jaw dropping fancy design. Or, the more subtle classy kind.
 
 #### Tutorials
 
