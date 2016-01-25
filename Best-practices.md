@@ -1,4 +1,4 @@
-*Note:* The guidelines provided below contain a mixture of points specific to this project (GPL), and some others that are generic to web development as a whole. 
+*Note:* The guidelines provided below contain a mixture of points specific to this project (GPL), and some others that are generic to web development as a whole.
 
 # Version control:
 
@@ -18,14 +18,85 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 * To all extents possible, push a commit as soon as you create it. Hoarding commits locally is a **bad idea**.
 
+* Ensure that all tests are passing before you push you commit to GitHub ([work needed](https://github.com/IEEECS-VIT/GPL/issues/50)).
+
 # Front end development:
 
 ### HTML:
 
+* Avoid using deprecated tags, as they will run out of browser support in the near future. Full list [here] ()
+
+* Adhere to code formatting specifications, so as to maintain uniformity.
+
+* Avoid splitting html tags across several lines unless absolutely necessary.
+
+* Be on the lookout for unclosed tags, mismatched tags, and so on.
+
+* Whilst using AngularJS, append `data-` to all `ng-` attributes, so as to maintain HTML5 compliance. 
+
 ### CSS:
 
+* Enable file watching within your IDE of choice, so as to keep CSS files [minified](). Use these minified equivalents in all style sheet references, for self defined CSS i particular.
+
+* Avoid inline styling (with the style attribute on html tags) at **all costs**.
+
+* Split the entire CSS across your website into sheets such that, each sheet contains all the styling for one particular page. Common segments like background colour, font, and navbar styling, et cetera should go in one file to be referenced across all pages. This keeps the CSS requests to a bare minimum, allowing the user's browse to render the pages quickly, even on phones.
+
+* To avoid [FOUC](), refer all stylesheets in the head section only. If you explicitly wish to refer all static assets after the `<body></body>`, use pre-loaders to allow all content to load, while your users wait.
+
+* Instead of serving CSS stylesheets (libraries in particular) directly from the server, switch to a CDN service, like [cdnjs](https://cdnjs.com) , [Cloudflare](https://www.cloudflare.com/), or even [Google CDN]().
+ 
 ### JavaScript:
+
+* Avoid using functions like map, filter, reduce, and the like for front end array operations, as they are significantly computationally expensive as compared to regular loops.
+
+* Reference all JavaScript sheets after the body tag closes, like so:
+```html
+<body>
+...
+</body>
+<script type="text/javascript" src="my cdn javscript source"></script>
+```
+
+This prevents the page render being blocked by the JavaScript resources, resulting in lower load times.
+
+* Declare all variables with the `var` directive.
+
+* Just like CSS stylesheets, ensure that all JavaScript references (libraries in particular) have been delegated to a CDN service.
+
+* Lastly, use a minification tool for JavaScript, in case the sheets are being referenced from the server.
 
 # Back end development:
 
+* If your code throws exceptions, ensure that those errors are handled by the pre-defined error handler, or one that you have built. Unhandled exceptions will lead to an application crash, and bring the site down for **anyone** who wants to use it. (This only applies to Node.js, as it does not use OS level threads to handle concurrent requests)
+
+* Confine to the ES6 standard of JavaScript. Hence, functions like map, filter, and reduce can be used on the backend, but only in their asynchronous form. See the next point for more details.
+
+* Every synchronous request made within a Node.js application is blocking, which means that it disbars the application server from handling any other requests made within the time window of that task's completion. From a user's perspective, this gets translated into latency and sluggishness. Many libraries offer synchronous alternatives, do not use them. For instance:
+
+:x:
+```javascript
+var bcrypt = require('bcrypt'); // bcryptjs on Windows
+var salt = bcrypt.genSaltSync(10);
+var passwordHash = bcrypt.hashSync('password', salt);
+```
+
+:heavy_check_mark:
+```javascript
+var hash;
+var bcrypt = require('bcrypt'); // bcryptjs on Windows
+bcrypt.hash('password', 10, function(err, result) {
+    if(err) {
+        console.error(err.message):
+    }
+    else {
+        hash = result;
+    }
+});
+```
+
+* Additionally, in situations where array traversal is required, such that the order of element processing is irrelevant, the library [async] (https://github.com/caolan/async) may be used.
+
 # Miscellaneous:
+
+* Make exhaustive use of keyboard shortcuts: This often gets lost as a **huge** understatement, but learning how to use keyboard shortcuts can and will improve your productivity, keeping your hand movements streamlined and focused. Checkout the exhaustive list for various IDEs [here]().
