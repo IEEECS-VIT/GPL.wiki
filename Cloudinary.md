@@ -9,3 +9,6 @@ Think of it like this: With images bundled in with the code, the server has to d
 HOW? Any decent CDN service has it's nodes scattered across the globe, about a few tens on every continent. Thereby, there is a local server belonging to this CDN service provider, which in all likelihood is physically closer than the application server to most of the users. 
 
 In short, the packets of data containing image information have to be transmitted a shorter distance, thereby reducing latency, speeding up response times, keeping your server less busy. 
+
+
+There are no major changes to be made to any project for Cloudinary integration, apart from adding the Cloudinary prefix to all `src` attributes on `img` tags. Create a Cloudinary account and play around with some of the features to gain finer understanding.
