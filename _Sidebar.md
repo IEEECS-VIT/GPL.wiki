@@ -14,7 +14,6 @@
 **Setup instructions**
   * [[Mac OSX]] 
   * [[Linux]]
-  * [[Ubuntu]]
   * [[Windows]]
 
 **Technical information**
