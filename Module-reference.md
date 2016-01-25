@@ -1,23 +1,3 @@
-Sno |  Directory | Remarks
-:-: |    :-:     |  :-:   
- 1  |[bin](https://github.com/IEEECS-VIT/GPL/tree/master/bin)|Holds the www application initiation script.
- 2  |[db](https://github.com/IEEECS-VIT/GPL/tree/master/db)  |A collection of database operation modules. 
- 3  |[public](https://github.com/IEEECS-VIT/GPL/tree/master/public)  |Static assets.
- 4  |[routes](https://github.com/IEEECS-VIT/GPL/tree/master/routes) |A collection of request handlers.
- 5  |[views](https://github.com/IEEECS-VIT/GPL/tree/master/views)   |Front end layouts.
- 6  |[worker](https://github.com/IEEECS-VIT/GPL/tree/master/worker) |Simulation related tasks.
- 7  |[.bowerrc](https://github.com/IEEECS-VIT/GPL/tree/master/.bowerrc) |Specifies bower asset installation directory. (*Deprecated*)
- 8  |[.gitattributes](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies file handling protocols.
- 9  |[.gitignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitignore) |Specifies sensitive files to be excluded from the version control index.  
- 10 |[app.js](https://github.com/IEEECS-VIT/GPL/tree/master/app.js) |Application bootstrapper, and middleware loader.
- 11 |[bower.json](https://github.com/IEEECS-VIT/GPL/tree/master/bower.json) |Specifies front end dependencies. (*Deprecated*)
- 12 |[LICENSE](https://github.com/IEEECS-VIT/GPL/tree/master/LICENSE)  |Self explanatory. 
- 13 |[newrelic.js](https://github.com/IEEECS-VIT/GPL/tree/master/newrelic.js) |Configuration file for the newrelic monitoring add-on. 
- 14 |[package.json](https://github.com/IEEECS-VIT/GPL/tree/master/package.json)|Specifies application metadata.
- 15 |[Procfile](https://github.com/IEEECS-VIT/GPL/tree/master/Procfile) |Specifies application startup command.
- 16 |[README.md](https://github.com/IEEECS-VIT/GPL/tree/master/README.md) |Brief setup instructions. 
- 17 |[schedule.js](https://github.com/IEEECS-VIT/GPL/tree/master/schedule.js) |All in one match schedule generator. To be moved to utilities.
-
 Directing focus to db, we observe:
 
 Sno |  Module | Remarks
