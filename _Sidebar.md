@@ -18,7 +18,6 @@
 **Technical information**
   * [[Overview]]
   * [[Module reference]]
-  * [[Points of interest]]
   * [[Heroku]]
   * [[Cloudinary]] 
  
