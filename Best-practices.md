@@ -4,7 +4,7 @@
 
 * Ensure that you run `git pull` within a terminal instance on the project directory frequently, ideally once every time before you start work on a new feature, to minimize the probability of encountering merge conflicts.
 
-* Ensure that every commit you push to the GitHub repository comes with a meaningful commit message. This allows your peers to conduct swifter code reviews, and improved overall understanding. The recommended format for a commit message is:
+* Ensure that every commit you push to the GitHub repository comes with a meaningful commit message. This allows your peers to conduct swifter code reviews, and improves overall understanding. The recommended format for a commit message is:
 
 ```
 Short one-liner commit summary, including functionality added, bugs fixed, other adjustments made.
