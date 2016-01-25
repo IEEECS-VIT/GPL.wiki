@@ -1,32 +1,32 @@
 Sno |  Directory | Remarks
 :-: |    :-:     |  :-:   
- 1  |bin         |Holds the www application initiation script.
- 2  |db          |A collection of database operation modules. 
- 3  |public      |Static assets.
- 4  |routes      |A collection of request handlers.
- 5  |views       |Front end layouts.
- 6  |worker      |Simulation related tasks.
- 7  |.bowerrc    |Specifies bower asset installation directory. (*Deprecated*)
- 8  |gitattibutes|Specifies file handling protocols.
- 9  |.gitignore  |Specifies sensitive files to be excluded from the version control index.  
- 10 |app.js      |Application bootstrapper, and middleware loader.
- 11 |bower.json  |Specifies front end dependencies. (*Deprecated*)
- 12 |LICENSE     |Self explanatory. 
- 13 |newrelic.js |Configuration file for the newrelic monitoring add-on. 
- 14 |package.json|Specifies application metadata.
- 15 |Procfile    |Specifies application startup command.
- 16 |README.md   |Brief setup instructions. 
- 17 |schedule.js |All in one match schedule generator. To be moved to utilities.
+ 1  |[bin](https://github.com/IEEECS-VIT/GPL/tree/master/bin)|Holds the www application initiation script.
+ 2  |[db](https://github.com/IEEECS-VIT/GPL/tree/master/db)  |A collection of database operation modules. 
+ 3  |[public](https://github.com/IEEECS-VIT/GPL/tree/master/public)  |Static assets.
+ 4  |[routes](https://github.com/IEEECS-VIT/GPL/tree/master/routes) |A collection of request handlers.
+ 5  |[views](https://github.com/IEEECS-VIT/GPL/tree/master/views)   |Front end layouts.
+ 6  |[worker](https://github.com/IEEECS-VIT/GPL/tree/master/worker) |Simulation related tasks.
+ 7  |[.bowerrc](https://github.com/IEEECS-VIT/GPL/tree/master/.bowerrc) |Specifies bower asset installation directory. (*Deprecated*)
+ 8  |[.gitattributes](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies file handling protocols.
+ 9  |[.gitignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitignore) |Specifies sensitive files to be excluded from the version control index.  
+ 10 |[app.js](https://github.com/IEEECS-VIT/GPL/tree/master/app.js) |Application bootstrapper, and middleware loader.
+ 11 |[bower.json](https://github.com/IEEECS-VIT/GPL/tree/master/bower.json) |Specifies front end dependencies. (*Deprecated*)
+ 12 |[LICENSE](https://github.com/IEEECS-VIT/GPL/tree/master/LICENSE)  |Self explanatory. 
+ 13 |[newrelic.js](https://github.com/IEEECS-VIT/GPL/tree/master/newrelic.js) |Configuration file for the newrelic monitoring add-on. 
+ 14 |[package.json](https://github.com/IEEECS-VIT/GPL/tree/master/package.json)|Specifies application metadata.
+ 15 |[Procfile](https://github.com/IEEECS-VIT/GPL/tree/master/Procfile) |Specifies application startup command.
+ 16 |[README.md](https://github.com/IEEECS-VIT/GPL/tree/master/README.md) |Brief setup instructions. 
+ 17 |[schedule.js](https://github.com/IEEECS-VIT/GPL/tree/master/schedule.js) |All in one match schedule generator. To be moved to utilities.
 
 Directing focus to db, we observe:
 
 Sno |  Module | Remarks
 :-: |   :-:   |  :-:   
- 1  |features |Helper modules for team data.
- 2  |passport |Social authentication code. 
- 3  |record   |Holds the team object structure.
- 4  |team     |Team data and associated tasks.
- 5  |users    |User authentication and associated methods.
+ 1  |[features](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-features.js)|Helper modules for team data.
+ 2  |[passport](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-passport.js) |Social authentication code. 
+ 3  |[record](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-record.js) |Holds the team object structure.
+ 4  |[team](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-team.js)    |Team data and associated tasks.
+ 5  |[users](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-users.js)|User authentication and associated methods.
 
 ---
 
@@ -68,9 +68,9 @@ Sno |  Method     | Remarks
 Sno |  Method       |  Remarks
 :-: |   :-:         |  :-:
  1  |getCount       |Calculates number of objects in the specified collection /current match collection.
- 2  |insert         |Creates a new user.
+ 2  |insert         |Creates a new user or submits a feature request.
  3  |getLeader      |Fetches leaderboard data, and marks the present team, if existing.
- 4  |forgotPassword |Generates a time-bound password reset link.
+ 4  |forgotPassword |Generates a time-bound password reset link and emails it to the user.
  5  |forgotUser     |Fetches team name details and emails the wrapped data to the user.
  6  |getReset       |Validates the password reset token for a given request.
  7  |resetPassword  |Resets the user password and sends confirmation email.
