@@ -12,9 +12,8 @@
   * [[Node.Js]]
 
 **Setup instructions**
-  * [[Mac OSX]] 
-  * [[Linux]]
-  * [[Windows]]
+  * [[Setup]] 
+  * [[File watching]]
 
 **Technical information**
   * [[Overview]]
