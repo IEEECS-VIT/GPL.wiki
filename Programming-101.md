@@ -12,4 +12,4 @@
 
 6. Lastly, enjoy yourself! There is nothing wrong with having some fun along the learning curve.
 
-*Note*: The instructions provided above apply to just about any technical project work, as you might have already guessed.
+> *Note*: The instructions provided above apply to just about any technical project work, as you might have already guessed.
