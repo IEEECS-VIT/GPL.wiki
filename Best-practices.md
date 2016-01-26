@@ -1,4 +1,4 @@
-*Note:* The guidelines provided below contain a mixture of points specific to this project (GPL), and some others that are generic to web development as a whole.
+> *Note:* The guidelines provided below contain a mixture of points specific to this project (GPL), and some others that are generic to web development as a whole.
 
 # Version control:
 
