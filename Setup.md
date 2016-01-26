@@ -14,4 +14,4 @@ https://www.mongodb.org/downloads#production
 
 However, it eats up a lot of RAM, so [Atom.io](https://atom.io/) is a lighter, free alternative, although it requires plugins to add additional functionality. If you wish, you may use [Sublime Text](http://www.sublimetext.com/) as well.
 
-*Attention!: Currently, installing bcrypt on Windows is a lengthy process, so use bcryptjs instead.*
+> *Attention!: Currently, installing bcrypt on Windows is a lengthy process, so use bcryptjs instead.*
