@@ -46,7 +46,7 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 ### CSS:
 
-* Enable file watching within your IDE of choice, so as to keep CSS files [minified](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en). Use these minified equivalents in all style sheet references, for self defined CSS in particular.
+* Enable file watching within your IDE of choice, so as to keep CSS files [minified](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en). Use these minified equivalents in all style sheet references, for self defined CSS in particular. The same applies to externally loaded libraries.
 
 * Avoid inline styling (with the style attribute on html tags) at **all costs**.
 
@@ -74,7 +74,7 @@ This prevents the page render being blocked by the JavaScript resources, resulti
 
 * Just like CSS stylesheets, ensure that all JavaScript references (libraries in particular) have been delegated to a CDN service.
 
-* Lastly, use a minification tool for JavaScript, in case the sheets are being referenced from the server.
+* Lastly, use a minification tool for JavaScript, in case the sheets are being referenced from the server. The same applies to externally loaded libraries.
 
 ### Images:
 Ensure that all images used are properly sized and compressed, preferably via [TinyPNG](https://tinypng.com/). The process of compression on one particular image may have to be applied multiple times, so as to shave away all the excess off the image. Once the image has been compressed, have it uploaded to the project's associated [Cloudinary](https://github.com/IEEECS-VIT/GPL/wiki/Cloudinary) account. While referencing images within HTML, specify both dimensions explicitly, else the browser will have to do more work calculating the missing dimension. Additionally, do not use the `PNG` format if the image does not require transparency. Stick with `JPEG` in all such cases.
