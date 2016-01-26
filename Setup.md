@@ -12,6 +12,6 @@ https://www.mongodb.org/downloads#production
 # IDE:
 [JetBrains WebStorm](https://www.jetbrains.com/webstorm/download/) is recommended, as it covers everything, including spectacular VCS integration, along with real time code analysis tools.
 
-However, it eats up a lot of RAM, so [Atom.io](https://atom.io/) is a lighter alternative. If you wish, you may use [Sublime Text](http://www.sublimetext.com/) as well.
+However, it eats up a lot of RAM, so [Atom.io](https://atom.io/) is a lighter alternative, although it requires plugins to be installed. If you wish, you may use [Sublime Text](http://www.sublimetext.com/) as well.
 
-*Attention!: Currently, installing bcrypt on windows is a lengthy process, and so bcryptjs is recommended as an alternative.*
+*Attention!: Currently, installing bcrypt on Windows is a lengthy process, and so use bcryptjs instead.*
