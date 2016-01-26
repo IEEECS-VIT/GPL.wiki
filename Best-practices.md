@@ -105,8 +105,8 @@ bcrypt.hash('password', 10, function(err, result) {
 });
 ```
 
-* Additionally, in situations where array traversal is required, such that the order of element processing is irrelevant, the library [async] (https://github.com/caolan/async) may be used.
+* Additionally, in situations where array traversal is required, such that the order of element processing is irrelevant, the library [async](https://github.com/caolan/async) may be used.
 
 # Miscellaneous:
 
-* Make exhaustive use of keyboard shortcuts: This often gets lost as a **huge** understatement, but learning how to use keyboard shortcuts can and will improve your productivity, keeping your hand movements streamlined and focused. Checkout the exhaustive list for various IDEs [here]().
+* Make exhaustive use of keyboard shortcuts: This often gets lost as a **huge** understatement, but learning how to use keyboard shortcuts can and will improve your productivity, keeping your hand movements streamlined and focused. Checkout the exhaustive list for various IDEs [here](https://github.com/IEEECS-VIT/GPL/wiki/Keyboard-shortcuts).
