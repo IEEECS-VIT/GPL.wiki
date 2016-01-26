@@ -23,4 +23,5 @@
  
 **Developer guidelines**
   * [[Best practices]]
+  * [[Keyboard shortcuts]]
   * [[Dev Ops]]
