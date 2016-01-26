@@ -18,13 +18,13 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 * To all extents possible, push a commit as soon as you create it. Hoarding commits locally is a **bad idea**.
 
-* Ensure that all tests are passing before you push you commit to GitHub ([work needed](https://github.com/IEEECS-VIT/GPL/issues/50)).
+* Ensure that all tests are passing before you push your commit to GitHub ([work needed](https://github.com/IEEECS-VIT/GPL/issues/50)).
 
 # Front end development:
 
 ### HTML:
 
-* Avoid using deprecated tags, as they will run out of browser support in the near future. Full list [here] ()
+* Avoid using deprecated tags, as they will run out of browser support in the near future. Full list [here](https://www.w3.org/TR/html5/obsolete.html)
 
 * Adhere to code formatting specifications, so as to maintain uniformity.
 
@@ -34,17 +34,27 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 * Whilst using AngularJS, append `data-` to all `ng-` attributes, so as to maintain HTML5 compliance. 
 
+:x:
+```html
+<div ng-if=""><\div>
+```
+
+:heavy_check_mark:
+``` html
+<div data-ng-if=""></div>
+```
+
 ### CSS:
 
-* Enable file watching within your IDE of choice, so as to keep CSS files [minified](). Use these minified equivalents in all style sheet references, for self defined CSS i particular.
+* Enable file watching within your IDE of choice, so as to keep CSS files [minified](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en). Use these minified equivalents in all style sheet references, for self defined CSS in particular.
 
 * Avoid inline styling (with the style attribute on html tags) at **all costs**.
 
-* Split the entire CSS across your website into sheets such that, each sheet contains all the styling for one particular page. Common segments like background colour, font, and navbar styling, et cetera should go in one file to be referenced across all pages. This keeps the CSS requests to a bare minimum, allowing the user's browse to render the pages quickly, even on phones.
+* Split the entire CSS across your website into sheets such that, each sheet contains all the styling for one particular page. Common segments like background colour, font, and navbar styling, et cetera should go in one file to be referenced across all pages. This keeps the CSS requests to a bare minimum, allowing the user's browser to render the pages quickly, even on phones.
 
-* To avoid [FOUC](), refer all stylesheets in the head section only. If you explicitly wish to refer all static assets after the `<body></body>`, use pre-loaders to allow all content to load, while your users wait.
+* To avoid [FOUC](https://en.wikipedia.org/wiki/Flash_of_unstyled_content), refer all stylesheets in the head section only. If you explicitly wish to refer all static assets after the `<body></body>`, use pre-loaders to allow all content to load, while your users wait.
 
-* Instead of serving CSS stylesheets (libraries in particular) directly from the server, switch to a CDN service, like [cdnjs](https://cdnjs.com) , [Cloudflare](https://www.cloudflare.com/), or even [Google CDN]().
+* Instead of serving CSS stylesheets (libraries in particular) directly from the server, switch to a CDN service, like [cdnjs](https://cdnjs.com) , [Cloudflare](https://www.cloudflare.com/), or even [Google CDN](https://developers.google.com/speed/libraries/).
  
 ### JavaScript:
 
