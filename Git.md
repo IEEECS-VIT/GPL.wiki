@@ -14,4 +14,4 @@ GitHub, on the other hand, is an online platform that offers Git hosting as a se
 
 * https://progit2.s3.amazonaws.com/en/2016-01-21-82fa5/progit-en.998.pdf
 
-*In order to acquire some real world experience with Git, feel free to use the [learn](http://github.com/IEEECS-VIT/learn) repository.*
+> *In order to acquire some real world experience with Git, feel free to use the [learn](http://github.com/IEEECS-VIT/learn) repository.*
