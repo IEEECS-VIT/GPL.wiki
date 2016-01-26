@@ -9,4 +9,4 @@ To become less befuddled when it comes to JavaScript, do have a look at the foll
 * Slightly more depth: https://www.codecademy.com/learn/javascript
 * References and more: http://www.tutorialspoint.com/javascript, https://developer.mozilla.org/en-US/docs/Web/JavaScript, http://www.w3schools.com/js/
 
-*Following the exact order mentioned above is not strictly necessary, but will help you stay focused on the task at hand*
+> *Following the exact order mentioned above is not strictly necessary, but will help you stay focused on the task at hand*
