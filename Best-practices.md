@@ -76,6 +76,9 @@ This prevents the page render being blocked by the JavaScript resources, resulti
 
 * Lastly, use a minification tool for JavaScript, in case the sheets are being referenced from the server.
 
+### Images:
+Ensure that all images used are properly sized and compressed, preferably via [TinyPNG](https://tinypng.com/). The process of compression on one particular image may have to be applied multiple times, so as to shave away all the excess off the image. Once the image has been compressed, have it uploaded to the project's associated [Cloudinary](https://github.com/IEEECS-VIT/GPL/wiki/Cloudinary) account. While referencing images within HTML, specify both dimensions explicitly, else the browser will have to do more work calculating the missing dimension. Additionally, do not use the `PNG` format if the image does not require transparency. Stick with `JPEG` in all such cases.
+
 # Back end development:
 
 * If your code throws exceptions, ensure that those errors are handled by the pre-defined error handler, or one that you have built. Unhandled exceptions will lead to an application crash, and bring the site down for **anyone** who wants to use it. (This only applies to Node.js, as it does not use OS level threads to handle concurrent requests)
