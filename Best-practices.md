@@ -60,7 +60,7 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 * Avoid using functions like map, filter, reduce, and the like for front end array operations, as they are significantly computationally expensive as compared to regular loops.
 
-* Reference all JavaScript sheets after the body tag closes, like so:
+* Reference all JavaScript sheets after the body tag closes, like so: (**NOT** applicable for [Google Analytics](https://analytics.google.com/analytics/web/) scripts, which must be loaded as the last unit in `<head></head>`)
 ```html
 <body>
 ...
