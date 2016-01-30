@@ -3,6 +3,7 @@
 * WebStorm: 
 
 https://www.jetbrains.com/webstorm/help/using-file-watchers.html
+
 In the process listed above, use the yuicompressor for both: JS as well as CSS. When specifying a path for the file watcher executable in the configuration dialog box, specify the scope of the file watcher to only watch `public/stylesheets` for CSS, and `public/javascript` for JS.
 
 * Atom:
