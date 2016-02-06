@@ -26,11 +26,11 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 * Avoid using deprecated tags, as they will run out of browser support in the near future. Full list [here](https://www.w3.org/TR/html5/obsolete.html)
 
-* Adhere to code formatting specifications, so as to maintain uniformity.
+* Adhere to code formatting specifications, so as to maintain uniformity. To keep productivity high, find the code formatting [keyboard shortcuts](https://github.com/IEEECS-VIT/GPL/wiki/Keyboard-shortcuts) for your IDE of choice.
 
 * Avoid splitting html tags across several lines unless absolutely necessary.
 
-* Be on the lookout for unclosed tags, mismatched tags, and so on.
+* Be on the lookout for unclosed tags, mismatched tags, and so on. 
 
 * Whilst using AngularJS, append `data-` to all `ng-` attributes, so as to maintain HTML5 compliance. 
 
@@ -46,7 +46,7 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 ### CSS:
 
-* Enable file watching within your IDE of choice, so as to keep CSS files [minified](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en). Use these minified equivalents in all style sheet references, for self defined CSS in particular. The same applies to externally loaded libraries.
+* Enable [file watching](https://github.com/IEEECS-VIT/GPL/wiki/File-watching) within your IDE of choice, so as to keep CSS files [minified](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en). Use these minified equivalents in all style sheet references, for self defined CSS in particular. The same applies to externally loaded libraries.
 
 * Avoid inline styling (with the style attribute on html tags) at **all costs**.
 
@@ -74,13 +74,15 @@ This prevents the page render being blocked by the JavaScript resources, resulti
 
 * Just like CSS stylesheets, ensure that all JavaScript references (libraries in particular) have been delegated to a CDN service.
 
-* Lastly, use a minification tool for JavaScript, in case the sheets are being referenced from the server. The same applies to externally loaded libraries.
+* Avoid performing computationally intense calculations, repetitive operations or HTML generation operations on the front end, as they reduce the application usability. All such tasks are to be performed on the back end, so as to reduce front end tasks to just rendering, nothing more. To inject HTML into a view, use [EJS partials](http://www.embeddedjs.com/examples/partials.html)
+
+* Lastly, use a minification tool for JavaScript, in case the sheets are being referenced from within the application itself. The same applies to externally loaded libraries.
 
 ### Images:
 
 * Ensure that all images used are properly sized and compressed, preferably via [TinyPNG](https://tinypng.com/). 
 
-* The process of compression on one particular image may have to be applied multiple times, so as to shave away all the excess off the image. 
+* The process of compression on one particular image may have to be applied multiple times, so as to shave away all the excess kilobytes off the image. 
 
 * Once the image has been compressed, have it uploaded to the project's associated [Cloudinary](https://github.com/IEEECS-VIT/GPL/wiki/Cloudinary) account. 
 
@@ -94,7 +96,7 @@ This prevents the page render being blocked by the JavaScript resources, resulti
 
 * Confine to the ES6 standard of JavaScript. Hence, functions like map, filter, and reduce can be used on the backend, but only in their asynchronous form. See the next point for more details.
 
-* Every synchronous request made within a Node.js application is blocking, which means that it disbars the application server from handling any other requests made within the time window of that task's completion. From a user's perspective, this gets translated into latency and sluggishness. Many libraries offer synchronous alternatives, do not use them. For instance:
+* Every synchronous request made within a Node.js application is blocking, which means that it disbars the application server from handling any other requests made within the time window of that task's completion. From a user's perspective, this gets translated into latency and sluggishness. Many libraries offer synchronous alternatives, **do not** use them. For instance:
 
 :x:
 ```javascript
