@@ -17,3 +17,7 @@
 
 * https://www.codementor.io/nodejs/tutorial
 * https://www.codeschool.com/courses/real-time-web-with-node-js
+
+##### Comprehensive list:
+
+http://stackoverflow.com/questions/2353818/how-do-i-get-started-with-node-js?rq=1
