@@ -14,9 +14,9 @@ While the prospect of not having a schema to organize and categorize data into a
 
 *(Some may argue that the NoSQL family of databases is susceptible to NoSQL injections, but handling for such edge cases is certainly a whole lot simpler than those of sanitizing user input for SQL and the like.)*
 
-5. More [here](https://www.mongodb.com/compare/mongodb-mysql)
+* More [here](https://www.mongodb.com/compare/mongodb-mysql)
 
-6. Performance benchmarks [here](https://blog.michaelckennedy.net/2010/04/29/mongodb-vs-sql-server-2008-performance-showdown/)
+* Performance benchmarks [here](https://blog.michaelckennedy.net/2010/04/29/mongodb-vs-sql-server-2008-performance-showdown/)
 
 [This table](https://docs.mongodb.org/manual/reference/sql-comparison/#terminology-and-concepts) provides a lucid correlation between SQL and NoSQL terminologies.
 
