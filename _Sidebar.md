@@ -10,6 +10,7 @@
   * [[JavaScript]]
   * [[Git]]
   * [[Node.Js]]
+  * [[MongoDB]]
 
 **Setup instructions**
   * [[Setup]] 
