@@ -26,6 +26,16 @@ Sno |  Method       | Remarks
 
 ---
 
+**db/mongo-record.js**
+
+Sno |  Method       |  Remarks
+:-: |   :-:         |  :-:
+ 1  |schema         |Generates and returns a sample user instance.
+ 2  |users          |Returns an array of dummy users.
+ 3  |players        |Generates a set of dummy players and coaches.
+
+---
+
 **db/mongo-team.js**
 
 Sno |  Method     | Remarks
