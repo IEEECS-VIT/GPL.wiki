@@ -10,16 +10,17 @@ Sno |  Directory | Remarks
  2  |[db](https://github.com/IEEECS-VIT/GPL/tree/master/db)  |A collection of database operation modules. 
  3  |[public](https://github.com/IEEECS-VIT/GPL/tree/master/public)  |Static assets.
  4  |[routes](https://github.com/IEEECS-VIT/GPL/tree/master/routes) |A collection of request handlers.
- 5  |[utils](https://github.com/IEEECS-VIT/GPL/tree/master/utils) | Automation utility scripts. 
- 6  |[views](https://github.com/IEEECS-VIT/GPL/tree/master/views)   |Front end layouts.
- 7  |[worker](https://github.com/IEEECS-VIT/GPL/tree/master/worker) |Simulation related tasks.
- 8  |[.bowerrc](https://github.com/IEEECS-VIT/GPL/tree/master/.bowerrc) |Specifies bower asset installation directory. (*Deprecated*)
- 9  |[.gitattributes](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies file handling protocols.
- 10  |[.gitignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitignore) |Specifies sensitive files to be excluded from the version control index.  
- 11 |[app.js](https://github.com/IEEECS-VIT/GPL/tree/master/app.js) |Application bootstrapper, and middleware loader.
- 12 |[bower.json](https://github.com/IEEECS-VIT/GPL/tree/master/bower.json) |Specifies front end dependencies. (*Deprecated*)
- 13 |[LICENSE](https://github.com/IEEECS-VIT/GPL/tree/master/LICENSE)  |Self explanatory. 
- 14 |[newrelic.js](https://github.com/IEEECS-VIT/GPL/tree/master/newrelic.js) |Configuration file for the newrelic monitoring add-on. 
- 15 |[package.json](https://github.com/IEEECS-VIT/GPL/tree/master/package.json)|Specifies application metadata.
- 16 |[Procfile](https://github.com/IEEECS-VIT/GPL/tree/master/Procfile) |Specifies application startup command.
- 17 |[README.md](https://github.com/IEEECS-VIT/GPL/tree/master/README.md) |Brief setup instructions. 
+ 5  |[tests](https://github.com/IEEECS-VIT/GPL/tree/master/tests) |The test suite for GPL.
+ 6  |[utils](https://github.com/IEEECS-VIT/GPL/tree/master/utils) | Automation utility scripts. 
+ 7  |[views](https://github.com/IEEECS-VIT/GPL/tree/master/views)   |Front end layouts.
+ 8  |[worker](https://github.com/IEEECS-VIT/GPL/tree/master/worker) |Simulation related tasks.
+ 9  |[.bowerrc](https://github.com/IEEECS-VIT/GPL/tree/master/.bowerrc) |Specifies bower asset installation directory. (*Deprecated*)
+ 10  |[.gitattributes](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies file handling protocols.
+ 11  |[.gitignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitignore) |Specifies sensitive files to be excluded from the version control index.  
+ 12 |[app.js](https://github.com/IEEECS-VIT/GPL/tree/master/app.js) |Application bootstrapper, and middleware loader.
+ 13 |[bower.json](https://github.com/IEEECS-VIT/GPL/tree/master/bower.json) |Specifies front end dependencies. (*Deprecated*)
+ 14 |[LICENSE](https://github.com/IEEECS-VIT/GPL/tree/master/LICENSE)  |Self explanatory. 
+ 15 |[newrelic.js](https://github.com/IEEECS-VIT/GPL/tree/master/newrelic.js) |Configuration file for the newrelic monitoring add-on. 
+ 16 |[package.json](https://github.com/IEEECS-VIT/GPL/tree/master/package.json)|Specifies application metadata.
+ 17 |[Procfile](https://github.com/IEEECS-VIT/GPL/tree/master/Procfile) |Specifies application startup command.
+ 18 |[README.md](https://github.com/IEEECS-VIT/GPL/tree/master/README.md) |Brief setup instructions. 
