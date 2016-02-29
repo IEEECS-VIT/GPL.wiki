@@ -36,7 +36,7 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 :x:
 ```html
-<div ng-if=""><\div>
+<div ng-if=""></div>
 ```
 
 :heavy_check_mark:
@@ -48,7 +48,7 @@ Broader commit explanation, up to one paragraph. (Optional)
 
 * Enable [file watching](https://github.com/IEEECS-VIT/GPL/wiki/File-watching) within your IDE of choice, so as to keep CSS files [minified](https://developers.google.com/speed/docs/insights/MinifyResources?hl=en). Use these minified equivalents in all style sheet references, for self defined CSS in particular. The same applies to externally loaded libraries.
 
-* Avoid inline styling (with the style attribute on html tags) at **all costs**.
+* Avoid inline styling (with the `style` attribute on html tags) at **all costs**.
 
 * Split the entire CSS across your website into sheets such that, each sheet contains all the styling for one particular page. Common segments like background colour, font, and navbar styling, et cetera should go in one file to be referenced across all pages. This keeps the CSS requests to a bare minimum, allowing the user's browser to render the pages quickly, even on phones.
 
@@ -92,9 +92,9 @@ This prevents the page render being blocked by the JavaScript resources, resulti
 
 # Back end development:
 
-* If your code throws exceptions, ensure that those errors are handled by the pre-defined error handler, or one that you have built. Unhandled exceptions will lead to an application crash, and bring the site down for **anyone** who wants to use it. (This only applies to Node.js, as it does not use OS level threads to handle concurrent requests)
+* If your code throws exceptions, ensure that those exceptions are handled by the pre-defined error handler, or one that you have built, in [app.js](https://github.com/IEEECS-VIT/GPL/blob/master/app.js). Unhandled exceptions will lead to an application crash, and bring the site down for **anyone** who wants to use it. (This only applies to Node.js, as it does not use OS level threads to handle concurrent requests)
 
-* Confine to the ES6 standard of JavaScript. Hence, functions like map, filter, and reduce can be used on the backend, but only in their asynchronous form. See the next point for more details.
+* Confine to the ES6 standard of JavaScript. Hence, functions like map, filter, and reduce can be used on the back end, but only in their asynchronous form. See the next point for more details.
 
 * Every synchronous request made within a Node.js application is blocking, which means that it disbars the application server from handling any other requests made within the time window of that task's completion. From a user's perspective, this gets translated into latency and sluggishness. Many libraries offer synchronous alternatives, **do not** use them. For instance:
 
