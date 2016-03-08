@@ -12,7 +12,7 @@ SNo | Script | Description
 3|[purge](https://github.com/IEEECS-VIT/GPL/blob/master/utils/purge.js)|Destroys the dummy database (disbarred on production environments)
 4|[schedule](https://github.com/IEEECS-VIT/GPL/blob/master/utils/schedule.js)|Creates a match schedule for the current round (adds padding teams to bring the overall count to a multiple of 8). Will fail if a schedule already exists.
 5|[scrape](https://github.com/IEEECS-VIT/GPL/blob/master/utils/commentary/scrape.js)|Scrapes commentary from a standard source and appends it to the [commentary archive](https://github.com/IEEECS-VIT/GPL/tree/master/utils/commentary).
-6|deploy|Promotes the code slug from [staging](http://gpl-dev.herokuapp.com) to [production](http://gravitaspremierleague.com)
+6|deploy|Promotes the code slug from [staging](http://gpl-dev.herokuapp.com) to [production](http://gpl.ieeecsvit.com)
 7|start|Starts a new host instance, fails if the port is occupied or a database connection cannot be established within the timeout period.
 8|stop|Kills the running hosting process.
 9|test|Executes the test suite for the given test directory, is also run automatically before every commit.
