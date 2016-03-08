@@ -41,8 +41,45 @@ The following realms need attention within the scope of tests:
 
 * **Simulation**
 
+# Contributions:
+
+To add a contributor to the developers page, all you have to do is append a record to the `contributors` key in `package.json`, and ensure that the corresponding image is present in the `developers` folder on Cloudinary. For instance, if the contributor's name is `Foo Bar`, the the image should be named `foo.jpg`.
+
+Usually, the `contributors` key in `package.json` is an array of objects, like so:
+
+```javascript
+contributors: [
+    {
+      "name": "Foo Bar",
+      "email": "foo.bar@foobar.com"
+    }, 
+    ...
+]
+``` 
+
+However, to accommodate year wise contributions, the above array of objects has been adjusted to an array of arrays. The index of each sub-array represents the year of contribution, and the elements within the sub array represent the contributors themselves, as usual. 
+
+```javascript
+contributors: [
+    [ // <= Year one, v1.0
+      {
+        "name": "Foo Bar",
+        "email": "foo.bar@foobar.com"
+      }...
+    ], 
+    [ // <= Year two, v2.0
+      {
+        "name": "Bar Foo",
+        "email": "bar.foo@barfoo.com"
+      }...
+    ],
+    ...
+]
+```
+In short, a new sub-array within contributors has to be created every year.
+
 # Optimization:
 Remember, there is nothing better than optimized code that gets the job done (Writing code in fewer lines is not necessarily an act of optimization). You will not only reduce the load on your servers, alleviating the need for additional machines, but keep your users happy as well.
 
-More to follow in this space.
 
+More to follow in this space.
