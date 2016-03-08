@@ -7,7 +7,7 @@
 
 SNo | Script | Description
 :-:|:-:|:-:
-1|sim|Runs all the scheduled match simulations for the given matchday and round combination
+1|[sim](https://github.com/IEEECS-VIT/GPL/blob/master/bin/simulate)|Runs all the scheduled match simulations for the given matchday and round combination
 2|[seed](https://github.com/IEEECS-VIT/GPL/blob/master/utils/seed.js)|Instantiates a dummy database with fake teams, players and an admin.
 3|[purge](https://github.com/IEEECS-VIT/GPL/blob/master/utils/purge.js)|Destroys the dummy database (disbarred on production environments)
 4|[schedule](https://github.com/IEEECS-VIT/GPL/blob/master/utils/schedule.js)|Creates a match schedule for the current round (adds padding teams to bring the overall count to a multiple of 8). Will fail if a schedule already exists.
