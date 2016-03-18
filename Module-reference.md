@@ -1,16 +1,17 @@
-Directing focus to db, we observe:
+Directing focus to the database directory, we observe:
 
 Sno |  Module | Remarks
 :-: |   :-:   |  :-:   
- 1  |[features](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-features.js)|Helper modules for team data.
- 2  |[passport](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-passport.js) |Social authentication code. 
- 3  |[record](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-record.js) |Holds the team object structure.
- 4  |[team](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-team.js)    |Team data and associated tasks.
- 5  |[users](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongo-users.js)|User authentication and associated methods.
+ 1  |[features](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoFeatures.js)|Helper modules for team data.
+ 2  |[helper](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoHelper.js)|Database helper modules.
+ 3  |[passport](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoPassport.js) |Social authentication code. 
+ 4  |[record](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoRecord.js) |Holds the team object structure.
+ 5  |[team](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoTeam.js)    |Team data and associated tasks.
+ 6  |[users](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoUsers.js)|User authentication and associated methods.
 
 ---
 
-**db/mongo-features.js**
+**database/mongoFeatures.js**
 
 Sno |  Method       | Remarks
 :-: |   :-:         | :-:
@@ -26,17 +27,30 @@ Sno |  Method       | Remarks
 
 ---
 
-**db/mongo-record.js**
+**database/mongoHelper.js**
+
+Sno |  Method       | Remarks
+:-: |   :-:         | :-:
+ 1  |scale|Scales down bytes to KB / MB, as specified.
+ 2  |parse|Process a string as Int / Float, as specified. 
+ 3  |forgotCallback|Returns a callback for forgot user / password operations.
+ 4  |shortlistRef|A reference object for post-round completion shortlisting.
+
+---
+
+**database/mongoRecord.js**
 
 Sno |  Method       |  Remarks
 :-: |   :-:         |  :-:
  1  |schema         |Generates and returns a sample user instance.
  2  |users          |Returns an array of dummy users.
  3  |players        |Generates a set of dummy players and coaches.
+ 4  |info           |Returns a blank template for the `info` collection.
+ 5  |stats          |Returns a blank template for the `stats` collection.
 
 ---
 
-**db/mongo-team.js**
+**database/mongoTeam.js**
 
 Sno |  Method     | Remarks
 :-: |   :-:       | :-:
@@ -47,13 +61,12 @@ Sno |  Method     | Remarks
  5  |shortList    |User authentication and associated methods.
  6  |adminInfo    |Fetches administrative statistics.
  7  |fetchMatches |Fetches matchday data for the current round, for all seven days.
- 8  |check        |Internal API to check whether a selected username has been taken or not.
- 9  |opponent     |Given a team number and a matchday, finds the opponent data for that pair.
- 10 |squad        |Fetches individual player stats for a given team.
+ 8  |opponent     |Given a team number and a matchday, finds the opponent data for that pair.
+ 9 |squad         |Fetches individual player stats for a given team.
 
 ---
 
-**db/mongo-users.js**
+**database/mongoUsers.js**
 
 Sno |  Method       |  Remarks
 :-: |   :-:         |  :-:
@@ -65,5 +78,5 @@ Sno |  Method       |  Remarks
  6  |getReset       |Validates the password reset token for a given request.
  7  |resetPassword  |Resets the user password and sends confirmation email.
  8  |updateUserTeam |Creates a team of players from the given selection.
- 9  |updateUserSquad|Updates the playing eleven, only valid when the 16 player team has been chosen.
+ 9  |updateMatchSquad|Updates the playing eleven, only valid when the 16 player team has been chosen.
  10 |fetchUser      |Multi-purpose method used to login users or check if a user exists.
