@@ -2,12 +2,12 @@ Directing focus to the database directory, we observe:
 
 Sno |  Module | Remarks
 :-: |   :-:   |  :-:   
- 1  |[features](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoFeatures.js)|Helper modules for team data.
- 2  |[helper](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoHelper.js)|Database helper modules.
- 3  |[passport](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoPassport.js) |Social authentication code. 
- 4  |[record](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoRecord.js) |Holds the team object structure.
- 5  |[team](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoTeam.js)    |Team data and associated tasks.
- 6  |[users](https://github.com/IEEECS-VIT/GPL/tree/master/db/mongoUsers.js)|User authentication and associated methods.
+ 1  |[features](https://github.com/IEEECS-VIT/GPL/tree/master/database/mongoFeatures.js)|Helper modules for team data.
+ 2  |[helper](https://github.com/IEEECS-VIT/GPL/tree/master/database/mongoHelper.js)|Database helper modules.
+ 3  |[passport](https://github.com/IEEECS-VIT/GPL/tree/master/database/mongoPassport.js) |Social authentication code. 
+ 4  |[record](https://github.com/IEEECS-VIT/GPL/tree/master/database/mongoRecord.js) |Holds the team object structure.
+ 5  |[team](https://github.com/IEEECS-VIT/GPL/tree/master/database/mongoTeam.js)    |Team data and associated tasks.
+ 6  |[users](https://github.com/IEEECS-VIT/GPL/tree/master/database/mongoUsers.js)|User authentication and associated methods.
 
 ---
 
