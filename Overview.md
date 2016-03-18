@@ -15,9 +15,9 @@ Sno |  Directory | Remarks
  7  |[views](https://github.com/IEEECS-VIT/GPL/tree/master/views)   |Front end layouts.
  8  |[worker](https://github.com/IEEECS-VIT/GPL/tree/master/worker) |Simulation related tasks.
  9  |[.codeclimate.yml](https://github.com/IEEECS-VIT/GPL/tree/master/.codeclimate.yml)|Denotes Codeclimate specification.
- 10  |[.csslintrc](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies CSSLint specification.
- 11  |[.eslintignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies files to be ignored from ESLint analysis.
- 12  |[.eslintrc](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies ESLint rules.
+ 10  |[.csslintrc](https://github.com/IEEECS-VIT/GPL/tree/master/.csslintrc)|Specifies CSSLint specification.
+ 11  |[.eslintignore](https://github.com/IEEECS-VIT/GPL/tree/master/.eslintignore)|Specifies files to be ignored from ESLint analysis.
+ 12  |[.eslintrc](https://github.com/IEEECS-VIT/GPL/tree/master/.eslintrc)|Specifies ESLint rules.
  13  |[.gitattributes](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies file handling protocols.
  14  |[.gitignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitignore) |Specifies sensitive files to be excluded from the version control index.  
  15 |[app.js](https://github.com/IEEECS-VIT/GPL/tree/master/app.js) |Application bootstrapper, and middleware loader.
