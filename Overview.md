@@ -7,20 +7,21 @@ More information on the release cycle of GPL can be found [here] (https://github
 Sno |  Directory | Remarks
 :-: |    :-:     |  :-:   
  1  |[bin](https://github.com/IEEECS-VIT/GPL/tree/master/bin)|Holds the www application initiation script.
- 2  |[db](https://github.com/IEEECS-VIT/GPL/tree/master/db)  |A collection of database operation modules. 
+ 2  |[database](https://github.com/IEEECS-VIT/GPL/tree/master/database)  |A collection of database operation modules. 
  3  |[public](https://github.com/IEEECS-VIT/GPL/tree/master/public)  |Static assets.
  4  |[routes](https://github.com/IEEECS-VIT/GPL/tree/master/routes) |A collection of request handlers.
  5  |[tests](https://github.com/IEEECS-VIT/GPL/tree/master/tests) |The test suite for GPL.
  6  |[utils](https://github.com/IEEECS-VIT/GPL/tree/master/utils) | Automation utility scripts. 
  7  |[views](https://github.com/IEEECS-VIT/GPL/tree/master/views)   |Front end layouts.
  8  |[worker](https://github.com/IEEECS-VIT/GPL/tree/master/worker) |Simulation related tasks.
- 9  |[.bowerrc](https://github.com/IEEECS-VIT/GPL/tree/master/.bowerrc) |Specifies bower asset installation directory. (*Deprecated*)
- 10  |[.gitattributes](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies file handling protocols.
- 11  |[.gitignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitignore) |Specifies sensitive files to be excluded from the version control index.  
- 12 |[app.js](https://github.com/IEEECS-VIT/GPL/tree/master/app.js) |Application bootstrapper, and middleware loader.
- 13 |[bower.json](https://github.com/IEEECS-VIT/GPL/tree/master/bower.json) |Specifies front end dependencies. (*Deprecated*)
- 14 |[LICENSE](https://github.com/IEEECS-VIT/GPL/tree/master/LICENSE)  |Self explanatory. 
- 15 |[newrelic.js](https://github.com/IEEECS-VIT/GPL/tree/master/newrelic.js) |Configuration file for the newrelic monitoring add-on. 
- 16 |[package.json](https://github.com/IEEECS-VIT/GPL/tree/master/package.json)|Specifies application metadata.
- 17 |[Procfile](https://github.com/IEEECS-VIT/GPL/tree/master/Procfile) |Specifies application startup command.
- 18 |[README.md](https://github.com/IEEECS-VIT/GPL/tree/master/README.md) |Brief setup instructions. 
+ 9  |[.codeclimate.yml](https://github.com/IEEECS-VIT/GPL/tree/master/.codeclimate.yml)|Denotes Codeclimate specification.
+ 10  |[.csslintrc](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies CSSLint specification.
+ 11  |[.eslintignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies files to be ignored from ESLint analysis.
+ 12  |[.eslintrc](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies ESLint rules.
+ 13  |[.gitattributes](https://github.com/IEEECS-VIT/GPL/tree/master/.gitattributes)|Specifies file handling protocols.
+ 14  |[.gitignore](https://github.com/IEEECS-VIT/GPL/tree/master/.gitignore) |Specifies sensitive files to be excluded from the version control index.  
+ 15 |[app.js](https://github.com/IEEECS-VIT/GPL/tree/master/app.js) |Application bootstrapper, and middleware loader.
+ 16 |[LICENSE](https://github.com/IEEECS-VIT/GPL/tree/master/LICENSE)  |Self explanatory. 
+ 17 |[package.json](https://github.com/IEEECS-VIT/GPL/tree/master/package.json)|Specifies application metadata.
+ 18 |[Procfile](https://github.com/IEEECS-VIT/GPL/tree/master/Procfile) |Specifies application startup command.
+ 19 |[README.md](https://github.com/IEEECS-VIT/GPL/tree/master/README.md) |Brief setup instructions. 
