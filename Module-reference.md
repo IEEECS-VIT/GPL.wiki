@@ -1,4 +1,4 @@
-Directing focus to the database directory, we observe:
+Directing focus to the [database](https://github.com/IEEECS-VIT/GPL/tree/master/database) directory, we observe:
 
 Sno |  Module | Remarks
 :-: |   :-:   |  :-:   
@@ -31,10 +31,10 @@ Sno |  Method       | Remarks
 
 Sno |  Method       | Remarks
 :-: |   :-:         | :-:
- 1  |scale|Scales down bytes to KB / MB, as specified.
- 2  |parse|Process a string as Int / Float, as specified. 
- 3  |forgotCallback|Returns a callback for forgot user / password operations.
- 4  |shortlistRef|A reference object for post-round completion shortlisting.
+ 1  |scale          |Scales down bytes to KB / MB, as specified.
+ 2  |parse          |Process a string as Int / Float, as specified. 
+ 3  |forgotCallback |Returns a callback for forgot user / password operations.
+ 4  |shortlistRef   |A reference object for post-round completion shortlisting.
 
 ---
 
@@ -60,23 +60,23 @@ Sno |  Method     | Remarks
  4  |map          |Given a team name, finds the team number.  
  5  |shortList    |User authentication and associated methods.
  6  |adminInfo    |Fetches administrative statistics.
- 7  |fetchMatches |Fetches matchday data for the current round, for all seven days.
- 8  |opponent     |Given a team number and a matchday, finds the opponent data for that pair.
- 9 |squad         |Fetches individual player stats for a given team.
+ 7  |fetchMatches |Fetches match day data for the current round, for all seven days.
+ 8  |opponent     |Given a team number and a match day, finds the opponent data for that pair.
+ 9  |squad        |Fetches individual player stats for a given team.
 
 ---
 
 **database/mongoUsers.js**
 
-Sno |  Method       |  Remarks
-:-: |   :-:         |  :-:
- 1  |getCount       |Calculates number of objects in the specified collection /current match collection.
- 2  |insert         |Creates a new user or submits a feature request.
- 3  |getLeader      |Fetches leaderboard data, and marks the present team, if existing.
- 4  |forgotPassword |Generates a time-bound password reset link and emails it to the user.
- 5  |forgotUser     |Fetches team name details and emails the wrapped data to the user.
- 6  |getReset       |Validates the password reset token for a given request.
- 7  |resetPassword  |Resets the user password and sends confirmation email.
- 8  |updateUserTeam |Creates a team of players from the given selection.
+Sno |  Method        |  Remarks
+:-: |   :-:          |  :-:
+ 1  |getCount        |Calculates number of objects in the specified collection /current match collection.
+ 2  |insert          |Creates a new user or submits a feature request.
+ 3  |getLeader       |Fetches leaderboard data, and marks the present team, if existing.
+ 4  |forgotPassword  |Generates a time-bound password reset link and emails it to the user.
+ 5  |forgotUser      |Fetches team name details and emails the wrapped data to the user.
+ 6  |getReset        |Validates the password reset token for a given request.
+ 7  |resetPassword   |Resets the user password and sends confirmation email.
+ 8  |updateUserTeam  |Creates a team of players from the given selection.
  9  |updateMatchSquad|Updates the playing eleven, only valid when the 16 player team has been chosen.
- 10 |fetchUser      |Multi-purpose method used to login users or check if a user exists.
+ 10 |fetchUser       |Multi-purpose method used to login users or check if a user exists.
