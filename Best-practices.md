@@ -82,13 +82,15 @@ This prevents the page render being blocked by the JavaScript resources, resulti
 
 * Ensure that all images used are properly sized and compressed, preferably via [TinyPNG](https://tinypng.com/). 
 
-* The process of compression on one particular image may have to be applied multiple times, so as to shave away all the excess kilobytes off the image. 
+* The process of compression on one particular image may have to be applied multiple times, so as to shave away all the excess kilobytes off the image.
 
-* Once the image has been compressed, have it uploaded to the project's associated [Cloudinary](https://github.com/IEEECS-VIT/GPL/wiki/Cloudinary) account. 
+* Once the image has been compressed, have it uploaded to the project's associated [Cloudinary](https://github.com/IEEECS-VIT/GPL/wiki/Cloudinary) account.
 
-* Whist referencing images within HTML, specify both dimensions explicitly, else the browser will have to do more work calculating the missing dimension. 
+* Whist referencing images within HTML, specify both dimensions explicitly, else the browser will have to do more work calculating the missing dimension.
 
 * Additionally, do not use the `PNG` format if the image does not require transparency. Stick with `JPEG` in all such cases.
+
+* Lastly, use image sprites to handle logos and all other such small / medium sized images, so that the entire set of logos / icons can be loaded in one go. For more details, check [this issue](https://github.com/IEEECS-VIT/GPL/issues/55). 
 
 # Back end development:
 
@@ -108,7 +110,7 @@ var passwordHash = bcrypt.hashSync('password', salt);
 :heavy_check_mark:
 ```javascript
 var hash;
-var bcrypt = require('bcrypt'); // bcryptjs on Windows
+var bcrypt = require('bcrypt'); // ensure that the postinstall script completes for this to work on Windows
 bcrypt.hash('password', 10, function(err, result) {
     if(err) {
         console.error(err.message):
