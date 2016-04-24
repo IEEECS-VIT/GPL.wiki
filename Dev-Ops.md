@@ -1,5 +1,5 @@
 # Automation:
-* During the course of regular workflow, you may encounter tasks that need to be performed on a periodic basis, such as testing, database cleanup, and code refactoring, static asset compression. 
+* During the course of regular workflow, you may encounter tasks that need to be performed on a periodic basis, such as testing, database cleanup, code refactoring, static asset compression, and many more. 
 
 * Identify automated alternatives to all such tasks, keeping all your focus directed toward the core segment of project work itself. For instance, database cleanup scenarios can be identified and automated with `JS` scripts. Add all such scripts to the folder `utils`, and add the run time command for these tasks to the `scripts` key in [package.json](https://github.com/IEEECS-VIT/GPL/blob/master/package.json#L12).
 
@@ -22,7 +22,7 @@ SNo | Script | Description
 
 # Code health:
 
-* Currently, [Code climate](https://codeclimate.com/github/IEEECS-VIT/GPL) is used as the code health monitoring tool. It provides a 4.0 scaled score based on a variety of factors, such as code repetition, bad styling (not necessarily that of CSS), inconsistent naming, and so on. Keep in mind that receiving a perfect score of 4.0 can prove to be irritatingly difficult. 
+* Currently, [Code climate](https://codeclimate.com/github/IEEECS-VIT/GPL) is used as the code health monitoring tool. It provides a 4.0 scaled score based on a variety of factors, such as code repetition, bad styling (not necessarily that of CSS), inconsistent naming, and so on. Keep in mind that receiving a perfect score of 4.0 can prove to be irritatingly difficult.
 
 * Given that the application depends on several other packages, keeping regular checks on the dependency status is an important part of code health. There are two halves to this task:
  
@@ -80,6 +80,5 @@ In short, a new sub-array within contributors has to be created every year.
 
 # Optimization:
 Remember, there is nothing better than optimized code that gets the job done (Writing code in fewer lines is not necessarily an act of optimization). You will not only reduce the load on your servers, alleviating the need for additional machines, but keep your users happy as well.
-
 
 More to follow in this space.
