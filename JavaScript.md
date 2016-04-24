@@ -1,6 +1,6 @@
 # A little something called JavaScript
 
-JavaScript, otherwise known as `JS`, is the magical glue that makes pages come alive. In more technical terms, it allows logic and associated fixtures like mathematical computation, sequential and selective constructs to be included within otherwise brainless web pages. Over the course of going through this wiki, you may realize how this project is built on JavaScript, almost entirely. For those with prior knowledge and experience of Java, C, C++, or perhaps even C#, learning JavaScript will be fairly straightforward.
+JavaScript, otherwise known as `JS`, is the magical glue that makes pages come alive. In more technical terms, it allows logic and associated fixtures like mathematical computation, sequential and selective constructs to be included within otherwise brainless web pages. Over the course of going through this wiki, you may realize how this project is built on JavaScript, almost entirely. For those with prior knowledge and experience of Java, C, C++, or perhaps even C#, learning JavaScript should be fairly straightforward.
 
 To become less befuddled when it comes to JavaScript, do have a look at the following references:
 
