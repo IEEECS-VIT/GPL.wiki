@@ -12,3 +12,5 @@ To become less befuddled when it comes to JavaScript, do have a look at the foll
 > *Following the exact order mentioned above is not strictly necessary, but will help you stay focused on the task at hand*
 
 > For those seeking in depth explanations and points of interest, or simply those with the thirst to learn, checkout [Eloquent JavaScript](http://eloquentjavascript.net/00_intro.html), or download the PDF edition of the book [here](http://eloquentjavascript.net/Eloquent_JavaScript.pdf). This is strongly recommended, even if you feel adequate with JavaScript.
+
+> Still hungry for more? [You don't know JS](https://github.com/getify/You-Dont-Know-JS).
