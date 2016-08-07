@@ -10,7 +10,7 @@ While the prospect of not having a schema to organize and categorize data into a
 
 3. Superior JSON support, thereby making direct one-to-one correspondence between query results and processing operations a reality.
 
-4. Circumvention of the SQL injection vulnerability: As queries are passed as JSON object arguemnts to function calls, and not as raw strings, SQL injections are avoided completely. 
+4. Circumvention of the SQL injection vulnerability: As queries are passed as JSON object arguments to function calls, and not as raw strings, SQL injections are avoided completely. 
 
 *(Some may argue that the NoSQL family of databases is susceptible to NoSQL injections, but handling for such edge cases is certainly a whole lot simpler than those of sanitizing user input for SQL and the like.)*
 
